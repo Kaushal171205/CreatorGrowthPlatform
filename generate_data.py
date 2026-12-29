@@ -22,7 +22,7 @@ warnings.filterwarnings('ignore')
 # ============================================================================
 
 # Add your API key here or use environment variable
-API_KEY = "API_KEY"  # Replace with your actual API key
+API_KEY = "AIzaSyBA5pt5KnnpZOrJA68ziONPEzbJJxqNbzA"  # Replace with your actual API key
 
 CHANNEL_IDS = [
     'UCmTM_hPCeckqN3cPWtYZZcg',
