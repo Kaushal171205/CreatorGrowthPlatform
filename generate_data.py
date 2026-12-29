@@ -8,12 +8,16 @@
 # Output: Creates channel_stats.csv and video_stats.csv
 # ============================================================================
 
+import os
 import pandas as pd
 import numpy as np
 import warnings
 import re
 from datetime import datetime
+from dotenv import load_dotenv
 from googleapiclient.discovery import build
+
+load_dotenv()
 
 warnings.filterwarnings('ignore')
 
@@ -21,8 +25,10 @@ warnings.filterwarnings('ignore')
 # CONFIGURATION
 # ============================================================================
 
-# Add your API key here or use environment variable
-API_KEY = "AIzaSyBA5pt5KnnpZOrJA68ziONPEzbJJxqNbzA"  # Replace with your actual API key
+# Load API key from .env / environment variable
+API_KEY = os.getenv("YOUTUBE_API_KEY")
+if not API_KEY:
+    raise ValueError("YOUTUBE_API_KEY not found. Please set it in your .env file.")
 
 CHANNEL_IDS = [
     'UCmTM_hPCeckqN3cPWtYZZcg',
